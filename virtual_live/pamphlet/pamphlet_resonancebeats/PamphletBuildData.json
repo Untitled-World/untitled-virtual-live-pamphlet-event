@@ -1,0 +1,145 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2593915769941778142
+  },
+  "m_Name": "PamphletBuildData",
+  "isCanClose": 0,
+  "isHalf": 1,
+  "defaultPage": 0,
+  "imageList": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1033006619257010799
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1219932730782819260
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7149539188770454972
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1502775562363547529
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4022474697116892647
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8788694710016925687
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1393473154908791044
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6546364846958990082
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5559237457638460743
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7207368622462596885
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2625989767120240466
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5142683642770456546
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7254225219800284495
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4263650761663850965
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3319597889101240430
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2552799696648336315
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5017714514833323263
+    }
+  ]
+}
