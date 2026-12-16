@@ -1,0 +1,137 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2593915769941778142
+  },
+  "m_Name": "PamphletBuildData",
+  "isCanClose": 0,
+  "isHalf": 1,
+  "defaultPage": 0,
+  "imageList": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3143952026244510004
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2139955984513016391
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9062204895889794618
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7218930300114717814
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3711069469743296337
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5259890208938243911
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9017643125315780823
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4336578021467468712
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7265395325237030493
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5423197492361092572
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8588235836521049557
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2132078868221932966
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5834195062898487952
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -863126869268754646
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7433643439150592104
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4765175319506853289
+    }
+  ]
+}
